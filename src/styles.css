@@ -1367,60 +1367,6 @@ code, pre, kbd, samp, .font-mono {
   mask-image: radial-gradient(ellipse 90% 75% at 55% 20%, #000 18%, transparent 78%);
 }
 
-/* Liquid-glass treatment for SSTV's interface, scoped to SSTV chrome. */
-body > div > header {
-  position: relative;
-  border: 1px solid var(--app-panel-border);
-  border-radius: 18px;
-  padding: 18px;
-  background: color-mix(in srgb, var(--app-surface) 72%, transparent);
-  box-shadow: var(--app-panel-shadow), inset 0 1px 0 rgba(255, 255, 255, .08);
-  backdrop-filter: blur(24px) saturate(1.4);
-  -webkit-backdrop-filter: blur(24px) saturate(1.4);
-}
-.app-panel {
-  border-color: var(--app-panel-border);
-  background: color-mix(in srgb, var(--app-surface) 78%, transparent);
-  box-shadow: var(--app-panel-shadow), inset 0 1px 0 rgba(255, 255, 255, .07);
-  backdrop-filter: blur(18px) saturate(1.25);
-  -webkit-backdrop-filter: blur(18px) saturate(1.25);
-}
-.file-drop-zone,
-.generator-details,
-.seo-doc-toc,
-.seo-doc-table-wrap {
-  box-shadow: var(--app-panel-shadow);
-}
-.app-btn-primary,
-.theme-bar__thumb,
-.mode-switch__thumb {
-  background-color: var(--app-accent);
-}
-.app-btn-primary:hover { background-color: var(--app-accent-hover); }
-.app-btn-secondary {
-  background: color-mix(in srgb, var(--app-surface) 76%, transparent);
-  border-color: var(--app-border-strong);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-button, a, [role="button"] { -webkit-tap-highlight-color: transparent; }
-button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--app-accent) 95%, white);
-  outline-offset: 3px;
-}
-@media (prefers-reduced-transparency: reduce) {
-  body > div > header, .app-panel, .app-btn-secondary {
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    background: var(--app-surface);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  body > div > header, .app-panel, .app-btn-primary, .app-btn-secondary {
-    transition: none !important;
-  }
-}
-
 
 .sstv-title {
   display: inline-block;
