@@ -1,8 +1,9 @@
-const CACHE_NAME = "erikraft-sstv-v2";
+const CACHE_NAME = "erikraft-sstv-v3";
 const APP_SHELL = [
   "/",
   "/favicon.png",
   "/manifest.webmanifest",
+  "/selfxss.html",
   "/ErikrafT-SSTV_LogoV1.jpg",
   "/ErikrafT-SSTV-192.png",
   "/ErikrafT-SSTV-512.png"
